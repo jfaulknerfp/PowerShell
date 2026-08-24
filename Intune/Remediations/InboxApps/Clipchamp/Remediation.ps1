@@ -8,6 +8,7 @@ $ErrorActionPreference = 'Stop'
 $AppPattern = '*Clipchamp*'
 $RemovedSomething = $false
 
+Write-Output '[Intune.Remediations.InboxApps.Clipchamp.Remove] Running ClipChamp Remediation script... '
 Write-Output 'Checking for Microsoft Clipchamp...'
 
 # ---------------------------------------------------------------------------
